@@ -1,0 +1,5 @@
+{
+  "name": "AI Style Scout",
+  "description": "An AI-powered personal styling consultant. Upload your full-body photo, and our AI will analyze your body shape, posture, and current style to provide personalized outfit and hairstyle recommendations instantly.",
+  "requestFramePermissions": []
+}
