@@ -1,0 +1,42 @@
+{
+  "name": "virtuals_token_analyst",
+  "description": "Analyze a token by contract address using market/on-chain/social signals and return actionable insight.",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "ca": {
+        "type": "string",
+        "description": "Token contract address"
+      },
+      "chain": {
+        "type": "string",
+        "enum": ["solana", "ethereum", "base"],
+        "description": "Target chain"
+      },
+      "persona": {
+        "type": "string",
+        "description": "Agent persona name",
+        "default": "냉철한 온체인 분석가"
+      }
+    },
+    "required": ["ca", "chain"]
+  },
+  "returns": {
+    "type": "object",
+    "properties": {
+      "buySuitability": {
+        "type": "string",
+        "enum": ["Buy", "Watch", "Avoid"]
+      },
+      "riskGrade": {
+        "type": "string",
+        "enum": ["Safe", "Degen", "Rug"]
+      },
+      "summary": { "type": "string" },
+      "scenarios": {
+        "type": "array",
+        "items": { "type": "string" }
+      }
+    }
+  }
+}
